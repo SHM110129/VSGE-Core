@@ -1,0 +1,22 @@
+#ifndef FILE_H
+#include "BasicHeaders.h"
+#include "File_INI.h"
+#include "File_WAV.h"
+#include "File_BMP.h"
+#include "File_MP4.h"
+#include "File_Json.h"
+#include "File_AnimCommon.h"
+#include "File_AnimClip.h"
+#include "File_Skeleton.h"
+#include "File_SkinnedMesh.h"
+#include "File_Character.h"
+#include "File_PNG.h"
+#include "File_JPEG.h"
+#include "File_TGA.h"
+#include "File_PPM.h"
+#include "File_Image.h"
+#include "File_Gltf.h"
+#include "File_PMX.h"
+#include "File_VMD.h"
+#define FILE_H
+#endif
