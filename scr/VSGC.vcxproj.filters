@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="头文件\File">
+      <UniqueIdentifier>{9f4a3262-eb1a-4034-a64c-8ee2c2af75d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Geographic">
+      <UniqueIdentifier>{52e70055-fcce-426c-8770-6e42002f235a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Anim">
+      <UniqueIdentifier>{7efff6ce-ae43-4654-a0d9-d3f8613b05cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Config">
+      <UniqueIdentifier>{d47af12b-4b43-49e9-b059-9c0bf5406551}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Geographic\Render">
+      <UniqueIdentifier>{7d2fc61b-6df7-4f19-8b24-baffe744221b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Geographic\Simulate">
+      <UniqueIdentifier>{a698d12b-4da5-47b0-89ef-563091191d01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Global">
+      <UniqueIdentifier>{3528e391-b88c-409e-9a6c-9af3fe360b93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\File\3D_Model">
+      <UniqueIdentifier>{a967f603-9260-477f-a0c4-2602c3f66378}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\File\Image">
+      <UniqueIdentifier>{514d3abb-6106-4442-8967-f7391590b4dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\File\Text">
+      <UniqueIdentifier>{80f998ef-dfc9-4841-9041-c8d4a43bf979}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Geographic\Render\PathTrace">
+      <UniqueIdentifier>{2033d9aa-4947-4451-a69c-418a67c94623}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Geographic\Render\Raster">
+      <UniqueIdentifier>{3db03cc5-2a7e-477d-bdd5-151d366c683c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Console">
+      <UniqueIdentifier>{d0276ea8-1ec4-4119-8c97-5eb7eccceddb}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="VSGE_Core\Window.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File.h">
+      <Filter>头文件\File</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_MP4.h">
+      <Filter>头文件\File</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\SceneData.h">
+      <Filter>头文件\Geographic</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\SceneData_Character.h">
+      <Filter>头文件\Geographic</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Anim_Attachment.h">
+      <Filter>头文件\Anim</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Anim_Flash.h">
+      <Filter>头文件\Anim</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Anim_Pro.h">
+      <Filter>头文件\Anim</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Anim_Face.h">
+      <Filter>头文件\Anim</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Anim_Humanoid.h">
+      <Filter>头文件\Anim</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Anim.h">
+      <Filter>头文件\Anim</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Config_Enums.h">
+      <Filter>头文件\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Config_Output.h">
+      <Filter>头文件\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Config_Render.h">
+      <Filter>头文件\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Config_Sim.h">
+      <Filter>头文件\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Config_Global.h">
+      <Filter>头文件\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Config_Anim.h">
+      <Filter>头文件\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Config.h">
+      <Filter>头文件\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Output.h">
+      <Filter>头文件\Geographic\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Dispatch.h">
+      <Filter>头文件\Geographic\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render.h">
+      <Filter>头文件\Geographic\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Simulate_Type.h">
+      <Filter>头文件\Geographic\Simulate</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Simulate.h">
+      <Filter>头文件\Geographic\Simulate</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Simulate_Constraints.h">
+      <Filter>头文件\Geographic\Simulate</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Simulate_SpatialHash.h">
+      <Filter>头文件\Geographic\Simulate</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Simulate_Scene.h">
+      <Filter>头文件\Geographic\Simulate</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Simulate_Cloth.h">
+      <Filter>头文件\Geographic\Simulate</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Simulate_Collision.h">
+      <Filter>头文件\Geographic\Simulate</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Simulate_Rigid.h">
+      <Filter>头文件\Geographic\Simulate</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Simulate_SoftSoft.h">
+      <Filter>头文件\Geographic\Simulate</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Simulate_Character.h">
+      <Filter>头文件\Geographic\Simulate</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Simulate_Simulation.h">
+      <Filter>头文件\Geographic\Simulate</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\GPU.h">
+      <Filter>头文件\Geographic</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Raster_Camera.h">
+      <Filter>头文件\Geographic\Render\Raster</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Raster_Geometry.h">
+      <Filter>头文件\Geographic\Render\Raster</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Raster_Raster.h">
+      <Filter>头文件\Geographic\Render\Raster</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Raster_Shade.h">
+      <Filter>头文件\Geographic\Render\Raster</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Raster_Type.h">
+      <Filter>头文件\Geographic\Render\Raster</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Raster_Shadow.h">
+      <Filter>头文件\Geographic\Render\Raster</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Raster_Lightmap.h">
+      <Filter>头文件\Geographic\Render\Raster</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Raster_OpenCL.h">
+      <Filter>头文件\Geographic\Render\Raster</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Raster_Process.h">
+      <Filter>头文件\Geographic\Render\Raster</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Raster.h">
+      <Filter>头文件\Geographic\Render\Raster</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Type.h">
+      <Filter>头文件\Geographic\Render\PathTrace</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Sampler.h">
+      <Filter>头文件\Geographic\Render\PathTrace</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Bvh.h">
+      <Filter>头文件\Geographic\Render\PathTrace</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Build.h">
+      <Filter>头文件\Geographic\Render\PathTrace</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Shade.h">
+      <Filter>头文件\Geographic\Render\PathTrace</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Trace.h">
+      <Filter>头文件\Geographic\Render\PathTrace</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Spectral.h">
+      <Filter>头文件\Geographic\Render\PathTrace</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_Common.h">
+      <Filter>头文件\Geographic\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Gpu.h">
+      <Filter>头文件\Geographic\Render\PathTrace</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Render_PathTrace.h">
+      <Filter>头文件\Geographic\Render\PathTrace</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Auto_include.h">
+      <Filter>头文件\Global</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\BasicHeaders.h">
+      <Filter>头文件\Global</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Mathematics_and_Physics.h">
+      <Filter>头文件\Global</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Version.h">
+      <Filter>头文件\Global</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_BMP.h">
+      <Filter>头文件\File\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_JPEG.h">
+      <Filter>头文件\File\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_PNG.h">
+      <Filter>头文件\File\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_TGA.h">
+      <Filter>头文件\File\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_PPM.h">
+      <Filter>头文件\File\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_Gltf.h">
+      <Filter>头文件\File\3D_Model</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_PMX.h">
+      <Filter>头文件\File\3D_Model</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_Skeleton.h">
+      <Filter>头文件\File\3D_Model</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_Character.h">
+      <Filter>头文件\File\3D_Model</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_SkinnedMesh.h">
+      <Filter>头文件\File\3D_Model</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_VMD.h">
+      <Filter>头文件\File\3D_Model</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_AnimClip.h">
+      <Filter>头文件\File\3D_Model</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_AnimCommon.h">
+      <Filter>头文件\File\3D_Model</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_INI.h">
+      <Filter>头文件\File\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_Json.h">
+      <Filter>头文件\File\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_WAV.h">
+      <Filter>头文件\File</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\File_Image.h">
+      <Filter>头文件\File\Image</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Graphic.h">
+      <Filter>头文件\Geographic</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Console_Editor.h">
+      <Filter>头文件\Console</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Console_Progress.h">
+      <Filter>头文件\Console</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Console_Shell.h">
+      <Filter>头文件\Console</Filter>
+    </ClInclude>
+    <ClInclude Include="VSGE_Core\Kernel.h">
+      <Filter>头文件\Global</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="CMake_Lists_For_OpenCl.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="VSGE_Core\VSGC_main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

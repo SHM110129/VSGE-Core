@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <Target Name="FetchOpenCL"
+          BeforeTargets="ClCompile"
+          Condition="!Exists('$(OpenCLLibMarker)')">
+    <Message Importance="high"
+             Text="[OpenCL] Missing $(OpenCLLibMarker), automatically downloading $(OpenCLSdkVersion) ..." />
+    <Exec Command="powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$(ProjRoot)scripts\fetch-opencl.ps1&quot; -Version $(OpenCLSdkVersion) -Arch $(OpenCLSdkArch)"
+          WorkingDirectory="$(ProjRoot)" />
+    <Error Condition="!Exists('$(OpenCLLibMarker)')"
+           Text="[OpenCL]Download failed. Please connect to the internet and try again, or manually put include/lib/bin into $(OpenCLDir)" />
+  </Target>
+</Project>

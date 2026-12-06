@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup>
+    <ProjRoot>$([MSBuild]::EnsureTrailingSlash('$(MSBuildThisFileDirectory)'))</ProjRoot>
+    <OpenCLDir>$(ProjRoot)OpenCL</OpenCLDir>
+    <OpenCLLibMarker>$(OpenCLDir)\lib\OpenCL.lib</OpenCLLibMarker>
+    <OpenCLSdkVersion>v2025.07.23</OpenCLSdkVersion>
+    <OpenCLSdkArch>Win-x64</OpenCLSdkArch>
+  </PropertyGroup>
+</Project>

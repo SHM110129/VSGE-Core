@@ -1,0 +1,253 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{457347ff-9726-44ed-83d0-40309195f0b2}</ProjectGuid>
+    <RootNamespace>VSGC</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>VSGC</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Static</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>false</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <Optimization>Disabled</Optimization>
+      <DisableSpecificWarnings>4819</DisableSpecificWarnings>
+<AdditionalIncludeDirectories>$(SolutionDir)OpenCL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OpenMPSupport>true</OpenMPSupport>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+<AdditionalLibraryDirectories>$(SolutionDir)OpenCL\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>OpenCL.lib</AdditionalDependencies>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <DisableSpecificWarnings>4819</DisableSpecificWarnings>
+      <AdditionalIncludeDirectories>$(SolutionDir)OpenCL\include</AdditionalIncludeDirectories>
+      <OpenMPSupport>true</OpenMPSupport>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)OpenCL\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>$(CoreLibraryDependencies);%(AdditionalDependencies);OpenCL.lib</AdditionalDependencies>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="VSGE_Core\Anim.h" />
+    <ClInclude Include="VSGE_Core\Anim_Attachment.h" />
+    <ClInclude Include="VSGE_Core\Anim_Face.h" />
+    <ClInclude Include="VSGE_Core\Anim_Flash.h" />
+    <ClInclude Include="VSGE_Core\Anim_Humanoid.h" />
+    <ClInclude Include="VSGE_Core\Anim_Pro.h" />
+    <ClInclude Include="VSGE_Core\Auto_include.h" />
+    <ClInclude Include="VSGE_Core\BasicHeaders.h" />
+    <ClInclude Include="VSGE_Core\Config.h" />
+    <ClInclude Include="VSGE_Core\Config_Anim.h" />
+    <ClInclude Include="VSGE_Core\Config_Enums.h" />
+    <ClInclude Include="VSGE_Core\Config_Global.h" />
+    <ClInclude Include="VSGE_Core\Config_Output.h" />
+    <ClInclude Include="VSGE_Core\Config_Render.h" />
+    <ClInclude Include="VSGE_Core\Config_Sim.h" />
+    <ClInclude Include="VSGE_Core\Console_Editor.h" />
+    <ClInclude Include="VSGE_Core\Console_Progress.h" />
+    <ClInclude Include="VSGE_Core\Console_Shell.h" />
+    <ClInclude Include="VSGE_Core\File.h" />
+    <ClInclude Include="VSGE_Core\File_AnimClip.h" />
+    <ClInclude Include="VSGE_Core\File_AnimCommon.h" />
+    <ClInclude Include="VSGE_Core\File_BMP.h" />
+    <ClInclude Include="VSGE_Core\File_Character.h" />
+    <ClInclude Include="VSGE_Core\File_Gltf.h" />
+    <ClInclude Include="VSGE_Core\File_Image.h" />
+    <ClInclude Include="VSGE_Core\File_INI.h" />
+    <ClInclude Include="VSGE_Core\File_JPEG.h" />
+    <ClInclude Include="VSGE_Core\File_Json.h" />
+    <ClInclude Include="VSGE_Core\File_MP4.h" />
+    <ClInclude Include="VSGE_Core\File_PMX.h" />
+    <ClInclude Include="VSGE_Core\File_PNG.h" />
+    <ClInclude Include="VSGE_Core\File_PPM.h" />
+    <ClInclude Include="VSGE_Core\File_Skeleton.h" />
+    <ClInclude Include="VSGE_Core\File_SkinnedMesh.h" />
+    <ClInclude Include="VSGE_Core\File_TGA.h" />
+    <ClInclude Include="VSGE_Core\File_VMD.h" />
+    <ClInclude Include="VSGE_Core\File_WAV.h" />
+    <ClInclude Include="VSGE_Core\GPU.h" />
+    <ClInclude Include="VSGE_Core\Graphic.h" />
+    <ClInclude Include="VSGE_Core\Kernel.h" />
+    <ClInclude Include="VSGE_Core\Mathematics_and_Physics.h" />
+    <ClInclude Include="VSGE_Core\Render.h" />
+    <ClInclude Include="VSGE_Core\Render_Common.h" />
+    <ClInclude Include="VSGE_Core\Render_Dispatch.h" />
+    <ClInclude Include="VSGE_Core\Render_Output.h" />
+    <ClInclude Include="VSGE_Core\Render_PathTrace.h" />
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Build.h" />
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Bvh.h" />
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Gpu.h" />
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Sampler.h" />
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Shade.h" />
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Spectral.h" />
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Trace.h" />
+    <ClInclude Include="VSGE_Core\Render_PathTrace_Type.h" />
+    <ClInclude Include="VSGE_Core\Render_Raster.h" />
+    <ClInclude Include="VSGE_Core\Render_Raster_Camera.h" />
+    <ClInclude Include="VSGE_Core\Render_Raster_Geometry.h" />
+    <ClInclude Include="VSGE_Core\Render_Raster_Lightmap.h" />
+    <ClInclude Include="VSGE_Core\Render_Raster_OpenCL.h" />
+    <ClInclude Include="VSGE_Core\Render_Raster_Process.h" />
+    <ClInclude Include="VSGE_Core\Render_Raster_Raster.h" />
+    <ClInclude Include="VSGE_Core\Render_Raster_Shade.h" />
+    <ClInclude Include="VSGE_Core\Render_Raster_Shadow.h" />
+    <ClInclude Include="VSGE_Core\Render_Raster_Type.h" />
+    <ClInclude Include="VSGE_Core\SceneData.h" />
+    <ClInclude Include="VSGE_Core\SceneData_Character.h" />
+    <ClInclude Include="VSGE_Core\Simulate.h" />
+    <ClInclude Include="VSGE_Core\Simulate_Character.h" />
+    <ClInclude Include="VSGE_Core\Simulate_Cloth.h" />
+    <ClInclude Include="VSGE_Core\Simulate_Collision.h" />
+    <ClInclude Include="VSGE_Core\Simulate_Constraints.h" />
+    <ClInclude Include="VSGE_Core\Simulate_Rigid.h" />
+    <ClInclude Include="VSGE_Core\Simulate_Scene.h" />
+    <ClInclude Include="VSGE_Core\Simulate_Simulation.h" />
+    <ClInclude Include="VSGE_Core\Simulate_SoftSoft.h" />
+    <ClInclude Include="VSGE_Core\Simulate_SpatialHash.h" />
+    <ClInclude Include="VSGE_Core\Simulate_Type.h" />
+    <ClInclude Include="VSGE_Core\Version.h" />
+    <ClInclude Include="VSGE_Core\Window.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="CMake_Lists_For_OpenCl.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="VSGE_Core\VSGC_main.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
